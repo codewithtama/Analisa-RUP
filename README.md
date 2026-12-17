@@ -80,3 +80,17 @@ Aplikasi ini ditujukan untuk jurnalis, aktivis antikorupsi, pegawai pengawas int
 
 - **Aplikasi 100% Offline**: Berkas manifest produksi tidak mendeklarasikan izin internet (`android.permission.INTERNET`). Seluruh proses analisis dan data yang disimpan berada di dalam memori internal perangkat pengguna.
 - **Akses Berkas Aman**: Menggunakan Storage Access Framework (SAF) bawaan Android untuk membaca berkas secara temporer tanpa membutuhkan izin baca/tulis penyimpanan penuh.
+
+---
+
+<!-- AUTO-UPDATE:START -->
+**⏰ Diperbarui pada:**
+- **WIB:** Kamis, 17 Desember 2026 17:20:00 WIB
+- **WITA:** Kamis, 17 Desember 2026 18:20:00 WITA
+- **WIT:** Kamis, 17 Desember 2026 19:20:00 WIT
+
+**💡 Kutipan Inspiratif:**
+> *"First, solve the problem. Then, write the code."* — John Johnson
+
+🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)
+<!-- AUTO-UPDATE:END -->
